@@ -14,6 +14,8 @@ public class SwitchQuiz {
             case "USER":
                 System.out.println("일반 사용자");
                 break;
+            default:
+                System.out.println("권한 없음");
         }
 
         // SUN, SAT 경우 "주말" 출력
